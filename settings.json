@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "Royalempiress.aternos.me",
-    "port":43905,
+    "port": 43905,
     "version": "1.20.1",
     "try-creative": false
   },
